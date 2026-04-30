@@ -8,6 +8,7 @@ A Flask-based web application intentionally designed with specific bugs to demon
 - Intentionally buggy service modules for testing error detection
 - Automated error triggering script for simulating production traffic
 - Real-time error reporting to AutoSRE incident API
+- Comprehensive specification and design documentation available in `.kiro/specs/dummy-error-app/`
 
 ## Setup
 
@@ -118,6 +119,7 @@ Ensure the AutoSRE incident API is running and accessible at `localhost:5000` be
 
 ```
 dummy-error-app/
+├── .kiro/specs/dummy-error-app/ # Specification and design documentation
 ├── app.py                 # Main Flask application
 ├── auth_service.py        # Authentication service (contains TypeError bug)
 ├── db_connection.py       # Database connection module (contains leak bug)
